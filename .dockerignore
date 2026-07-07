@@ -1,0 +1,11 @@
+.git
+__pycache__
+*.pyc
+*.pkl
+*.pt
+*.pth
+*.mp4
+*.avi
+dataset
+datasets
+outputs
