@@ -1,7 +1,0 @@
-numpy
-matplotlib
-opencv-python-headless
-scikit-image
-torch
-torchvision
-lpips

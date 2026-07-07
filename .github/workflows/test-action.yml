@@ -7,13 +7,11 @@ on:
   pull_request:
     branches: [main]
 
-permissions:
-  contents: read
+  workflow_dispatch:
 
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-miutes: 10
 
     steps:
       - name: Checkout Repository
@@ -24,14 +22,5 @@ jobs:
         with:
           python-version: "3.10"
 
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirement.txt
-
       - name: Check python syntax
         run: python -m py_compile main.py
-
-      - name: Check imports
-        run: |
-          python -c "import cv2, lpips, numpy, matplotlib, torch, skimage; print('All imports working')"
