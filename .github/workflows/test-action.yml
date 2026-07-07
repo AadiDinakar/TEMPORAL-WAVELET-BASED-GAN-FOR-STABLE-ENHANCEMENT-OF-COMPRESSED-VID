@@ -33,5 +33,5 @@ jobs:
         run: python -m py_compile main.py
 
       - name: Check imports
-        run:|
+        run: |
           python -c "import cv2, lpips, numpy, matplotlib, torch, skimage; print('All imports working')"
